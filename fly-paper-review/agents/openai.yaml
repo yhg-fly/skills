@@ -1,0 +1,4 @@
+interface:
+  display_name: "无人机论文同格式综述"
+  short_description: "依据十篇已有综述生成同格式中文图文笔记，核对章节、图表与实验覆盖"
+  default_prompt: "使用 $fly-paper-review，按我在 flyskill 中整理的综述格式，为提供的论文生成完整中文 Word 图文综述，逐项核对不漏项、不加项。"
